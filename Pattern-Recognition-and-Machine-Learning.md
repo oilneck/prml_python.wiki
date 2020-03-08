@@ -19,6 +19,6 @@ git clone https://github.com/oilneck/prml_python.git
 |:---:|:---:|:---:|
 |sec.1 : bayesian fitting|sec.4 : logistic regression|sec.5 : neural network|
 ## Text 
-<object data="https://github.com/oilneck/prml_python/files/4303912/Regularization.pdf" type="application/pdf" width="100%" height="100%">
+<iframe>C:/Users/Fujimoto/Desktop/Lab/physics_summarize/Regularization_Method/Regularization.pdf</iframe>
 
 - [Regularization](https://github.com/oilneck/prml_python/files/4303912/Regularization.pdf)
