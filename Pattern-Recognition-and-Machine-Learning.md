@@ -21,7 +21,7 @@ git clone https://github.com/oilneck/prml_python.git
 ## Text
   <div class="iframe__wrap">
    <iframe 
-    src="https://docs.google.com/viewer?url=https://github.com/oilneck/prml_python/files/4303912/Regularization.pdf&embedded=true" width="565" height="792" frameborder="0"></iframe>
+    src="https://docs.google.com/viewer?url=https://github.com/oilneck/prml_python/files/4303912/Regularization.pdf" width="565" height="792" frameborder="0"></iframe>
 <div>
  
 - [Regularization](https://github.com/oilneck/prml_python/files/4303912/Regularization.pdf)
