@@ -61,8 +61,14 @@ git clone https://github.com/oilneck/prml_python.git
       <td><img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
       </td>
       <td>
-<img src="https://user-images.githubusercontent.com/60212785/76187782-9e6efe00-6219-11ea-9e8c-c8e6c20f431a.PNG"width="250px">
+<img src="https://user-images.githubusercontent.com/60212785/76187882-ee4dc500-6219-11ea-8434-0820213c80c9.PNG"width="250px">
       </td>
+   </tr>
+   <tr>
+      <th></th>
+      <td>function approximation</td>
+      <td>classification</td>
+      <td>scaled conjugate method</td>
    </tr>
 </tbody>
 </table>
