@@ -60,7 +60,9 @@ git clone https://github.com/oilneck/prml_python.git
       </td>
       <td><img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
       </td>
-      <td></td>
+      <td>
+<img src="https://user-images.githubusercontent.com/60212785/76187782-9e6efe00-6219-11ea-9e8c-c8e6c20f431a.PNG"width="250px">
+      </td>
    </tr>
 </tbody>
 </table>
