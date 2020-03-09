@@ -21,11 +21,6 @@ git clone https://github.com/oilneck/prml_python.git
 
 
 
-
-
-
-
-
 <img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
 
 <table>
@@ -51,7 +46,7 @@ git clone https://github.com/oilneck/prml_python.git
    <tr>
       <th>sec.4</th>
       <td>
-
+       <img src="https://user-images.githubusercontent.com/60212785/76186851-02dc8e00-6217-11ea-9fda-aec9e90f139d.PNG"width="250px">
       </td>
    </tr>
 </tbody>
