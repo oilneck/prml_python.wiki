@@ -66,7 +66,7 @@ git clone https://github.com/oilneck/prml_python.git
    </tr>
    <tr>
       <th></th>
-      <td align="center">function approximation</td>
+      <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec5/function_approx.py">function approximation</a></td>
       <td align="center">classification in NN</td>
       <td align="center">scaled conjugate method</td>
    </tr>
