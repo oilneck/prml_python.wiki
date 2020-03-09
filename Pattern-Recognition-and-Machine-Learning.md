@@ -24,7 +24,7 @@ git clone https://github.com/oilneck/prml_python.git
 
 
 
-<img src="https://user-images.githubusercontent.com/60212785/74105720-b1070080-4ba3-11ea-90b3-e56cb9769cf4.png" width="250px" alt="section1">
+
 
 <img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
 <table>
@@ -37,8 +37,14 @@ git clone https://github.com/oilneck/prml_python.git
        <td>
        <img src="https://user-images.githubusercontent.com/60212785/76184494-7ed2d800-620f-11ea-8a14-f202440bdae6.PNG" width="250px">
       </td>
-       <td>テキストが入ります</td>
+       <td>
+       <img src="https://user-images.githubusercontent.com/60212785/74105720-b1070080-4ba3-11ea-90b3-e56cb9769cf4.png" width="250px" alt="section1">
+      </td>
    </tr>
+      <th></th>
+      <td>polynomial fitting</td>
+      <td>root MSE</td>
+      <td>baysian fitting</td>
 </tbody>
 </table>
 
