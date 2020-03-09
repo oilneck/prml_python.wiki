@@ -15,11 +15,6 @@ git clone https://github.com/oilneck/prml_python.git
 
 3. Run some demonstration files in Sec1~Sec5 folder.
 ## Execution example
-
-
-
-
-
 <table>
 <tbody>
    <tr>
@@ -60,7 +55,9 @@ git clone https://github.com/oilneck/prml_python.git
    </tr>
    <tr>
       <th>sec.5</th>
-      <td></td>
+      <td>
+<img src="https://user-images.githubusercontent.com/60212785/76187603-1be63e80-6219-11ea-938b-ab31a01093ac.PNG"width="250px">
+      </td>
       <td><img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
       </td>
       <td></td>
