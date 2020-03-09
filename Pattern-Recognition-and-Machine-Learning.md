@@ -21,7 +21,7 @@ git clone https://github.com/oilneck/prml_python.git
 
 
 
-<img src="https://user-images.githubusercontent.com/60212785/76184345-f6543780-620e-11ea-9630-a82056d91f51.PNG" width="200px" alt="section1">
+
 
 <img src="https://user-images.githubusercontent.com/60212785/76184494-7ed2d800-620f-11ea-8a14-f202440bdae6.PNG" width="250px">
 
@@ -29,14 +29,14 @@ git clone https://github.com/oilneck/prml_python.git
 
 <img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
 <table>
-    <tbody>
-       <tr>
-            <th>見出し</th>
-            <td>テキストが入ります</td>
-            <td>テキストが入ります</td>
-            <td>テキストが入ります</td>
-        </tr>
-    </tbody>
+<tbody>
+   <tr>
+       <th>sec.1</th>
+       <td><img src="https://user-images.githubusercontent.com/60212785/76184345-f6543780-620e-11ea-9630-a82056d91f51.PNG" width="200px" alt="section1"></td>
+       <td>テキストが入ります</td>
+       <td>テキストが入ります</td>
+   </tr>
+</tbody>
 </table>
 
 ## Archive 
