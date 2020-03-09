@@ -31,6 +31,6 @@ git clone https://github.com/oilneck/prml_python.git
 |:---:|:---:|:---:|:---:|
 ||polynomial fitting|root MSE|bayesian fitting|
 |sec.4||<img src="https://user-images.githubusercontent.com/60212785/74105786-41dddc00-4ba4-11ea-9c01-ebb161f89986.png" width="210px">||
-|:---:|:---:|:---:|:---:|
+|||logistic regression||
 ## Archive 
 - [Regularization method for NN](https://github.com/oilneck/prml_python/files/4304634/RegularizationMethod_NN.pdf)
