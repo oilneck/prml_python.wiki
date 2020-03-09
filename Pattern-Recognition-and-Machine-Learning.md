@@ -20,10 +20,6 @@ git clone https://github.com/oilneck/prml_python.git
 
 
 
-
-<img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
-
-
 <table>
 <tbody>
    <tr>
@@ -52,6 +48,22 @@ git clone https://github.com/oilneck/prml_python.git
       <td>
 <img src="https://user-images.githubusercontent.com/60212785/74105786-41dddc00-4ba4-11ea-9c01-ebb161f89986.png" width="210px">
       </td>
+      <td>
+<img src="https://user-images.githubusercontent.com/60212785/76187307-58fe0100-6218-11ea-86dd-0ac3e9f5f82e.PNG"width="210px">
+      </td>
+   </tr>
+   <tr>
+      <th></th>
+      <td>sigmoid function</td>
+      <td>binary class classification</td>
+      <td>multi class classification</td>
+   </tr>
+   <tr>
+      <th>sec.5</th>
+      <td></td>
+      <td><img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
+      </td>
+      <td></td>
    </tr>
 </tbody>
 </table>
