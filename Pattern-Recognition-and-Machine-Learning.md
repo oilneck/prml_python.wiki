@@ -22,8 +22,8 @@ git clone https://github.com/oilneck/prml_python.git
 <img src="https://user-images.githubusercontent.com/60212785/74105720-b1070080-4ba3-11ea-90b3-e56cb9769cf4.png" width="250px" alt="section1">
 
 |sec.1||||
-||polynomial fitting|root MSE|bayesian fitting|
-|:---:|:---:|:---:|:---:|
+|     |polynomial fitting|root MSE|bayesian fitting|
+|:---:|:---:|:---:|:---:]
 |sec.4||<img src="https://user-images.githubusercontent.com/60212785/74105786-41dddc00-4ba4-11ea-9c01-ebb161f89986.png" width="210px">||
 |||logistic regression||
 ## Archive 
