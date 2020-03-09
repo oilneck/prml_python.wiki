@@ -49,7 +49,7 @@ git clone https://github.com/oilneck/prml_python.git
    </tr>
    <tr>
       <th></th>
-      <td align="center">sigmoid function</td>
+      <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec4/sigmoid/sigmoid.py">sigmoid function</a></td>
       <td align="center">binary class classification</td>
       <td align="center">multi class classification</td>
    </tr>
