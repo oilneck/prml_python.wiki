@@ -38,13 +38,13 @@ git clone https://github.com/oilneck/prml_python.git
    <tr>
       <th>sec.4</th>
       <td align="center">
-       <img src="https://user-images.githubusercontent.com/60212785/76186851-02dc8e00-6217-11ea-9fda-aec9e90f139d.PNG"width="250px">
+       <img src="https://user-images.githubusercontent.com/60212785/76186851-02dc8e00-6217-11ea-9fda-aec9e90f139d.PNG"width="270px">
       </td>
       <td align="center">
 <img src="https://user-images.githubusercontent.com/60212785/74105786-41dddc00-4ba4-11ea-9c01-ebb161f89986.png" width="220px">
       </td>
       <td align="center">
-<img src="https://user-images.githubusercontent.com/60212785/76187307-58fe0100-6218-11ea-86dd-0ac3e9f5f82e.PNG"width="220px">
+<img src="https://user-images.githubusercontent.com/60212785/76187307-58fe0100-6218-11ea-86dd-0ac3e9f5f82e.PNG"width="200px">
       </td>
    </tr>
    <tr>
