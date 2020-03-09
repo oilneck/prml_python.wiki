@@ -75,4 +75,12 @@ git clone https://github.com/oilneck/prml_python.git
 
 
 ## Archive 
-- [Regularization method for NN](https://github.com/oilneck/prml_python/files/4304634/RegularizationMethod_NN.pdf)
+<table class="table table-hover">
+<tbody>
+<tr>
+    <td align="center" valign="top">Regularization method for neural network<br> 
+  <a href="https://github.com/oilneck/prml_python/files/4304634/RegularizationMethod_NN.pdf"> NeuralNetwork.pdf </a>
+    </td>
+</tr>
+</tbody>
+</tabel>
