@@ -79,7 +79,7 @@ git clone https://github.com/oilneck/prml_python.git
 <tbody>
 <tr>
     <td align="center" valign="top">Regularization method for neural network<br> 
-<a href="https://github.com/oilneck/prml_python/files/4309870/RegularizationMethod_NN.pdf">NeuralNetwork.pdf</a>
+<a href="https://github.com/oilneck/prml_python/files/4309870/RegularizationMethod_NN.pdf" target="_blank">NeuralNetwork.pdf</a>
     </td>
 </tr>
 </tbody>
