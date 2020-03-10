@@ -51,7 +51,7 @@ git clone https://github.com/oilneck/prml_python.git
 <a href="https://github.com/oilneck/prml_python/blob/master/Sec3/linear_basis.py" > linear basis function</a>
 </td>
 <td align="center">
-<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/predictive_distribution" > predictive distribution</a>
+<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/predictive_distribution.py" > predictive distribution</a>
 </td>
 <td align="center">
 <a href="https://github.com/oilneck/prml_python/blob/master/Sec3/evidence_function" > evidence function</a>
