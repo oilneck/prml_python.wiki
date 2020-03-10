@@ -32,7 +32,7 @@ git clone https://github.com/oilneck/prml_python.git
    <tr>
       <th></th>
       <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec1/Fitting_data/poly_fitting.py">polynomial fitting</a></td>
-      <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec1/Fitting_data/RMSE.py">root MSE</a></td>
+      <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec1/Fitting_data/RMSE.py">Mean square error</a></td>
       <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec1/Fitting_data/bayesian_fitting.py">bayesian fitting</a></td>
    </tr>
    <tr>
