@@ -54,7 +54,7 @@ git clone https://github.com/oilneck/prml_python.git
 <a href="https://github.com/oilneck/prml_python/blob/master/Sec3/predictive_distribution.py" > predictive distribution</a>
 </td>
 <td align="center">
-<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/evidence_function" > evidence function</a>
+<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/evidence_function.py" > evidence function</a>
 </td>
 </tr>
      <tr>
