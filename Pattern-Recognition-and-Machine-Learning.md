@@ -79,7 +79,7 @@ git clone https://github.com/oilneck/prml_python.git
 <tbody>
 <tr>
     <td align="center" valign="top">Regularization method for neural network<br> 
-    <a href="https://github.com/oilneck/prml_python/files/4311008/RegularizationMethod_NN.pdf">NeuralNetwork.pdf</a>
+    <a href="https://wixlabs-pdf-dev.appspot.com/assets/pdfjs/web/viewer.html?file=%2Fpdfproxy%3Finstance%3Dj1Owkajwv-xbVxm8TC6im7GP7FUgSTUSDqi_60V56u8.eyJpbnN0YW5jZUlkIjoiZWU1M2FhOTctZWJjMS00NjIwLTk5NDQtYWU3MjVmMjA0ZjM3IiwiYXBwRGVmSWQiOiIxM2VlMTBhMy1lY2I5LTdlZmYtNDI5OC1kMmY5ZjM0YWNmMGQiLCJtZXRhU2l0ZUlkIjoiM2EwMmU4ZTUtYzAzMS00ZTIxLWE3ZjItOTUyYzZmYzk2NTQ0Iiwic2lnbkRhdGUiOiIyMDIwLTAzLTEwVDEyOjE5OjMwLjk4N1oiLCJkZW1vTW9kZSI6ZmFsc2UsImFpZCI6IjI2Yjc4MDE0LTllYTktNGNlMi04MTllLTkyODM5MzMxN2IxYyIsImJpVG9rZW4iOiJkNDUxNDI3Mi0yYmYwLTA4MDEtM2ViNi0zYjVlMzBlOTJhNzMiLCJzaXRlT3duZXJJZCI6IjVkNTdjNjUwLTA1YTktNDFiNS1iMmFiLTEyNTkxMGE5Zjk4ZCJ9%26compId%3Dcomp-k7luz6mp%26url%3Dhttps%3A%2F%2Fdocs.wixstatic.com%2Fugd%2F5d57c6_a17e2152db5c4140a070805af46f87e1.pdf#page=1&links=true&originalFileName=RegularizationMethod_NN&locale=ja&allowDownload=true&allowPrinting=false">NeuralNetwork.pdf</a>
     </td>
 </tr>
 </tbody>
