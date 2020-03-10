@@ -40,6 +40,8 @@ git clone https://github.com/oilneck/prml_python.git
        <td align="center">
 <img src="https://user-images.githubusercontent.com/60212785/76360400-442c8500-6360-11ea-946c-658d7894b066.PNG" width="300px">
 <\td>
+<td> <img width="250px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
+</td>
    </tr>
      <tr>
       <th>sec.4</th>
