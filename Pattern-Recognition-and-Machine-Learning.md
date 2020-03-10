@@ -36,6 +36,12 @@ git clone https://github.com/oilneck/prml_python.git
       <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec1/Fitting_data/bayesian_fitting.py">bayesian fitting</a></td>
    </tr>
    <tr>
+　　　<th>sec.3 </th>
+       <td align="center">
+<img src="https://user-images.githubusercontent.com/60212785/76360400-442c8500-6360-11ea-946c-658d7894b066.PNG" width="300px">
+<\td>
+   </tr>
+     <tr>
       <th>sec.4</th>
       <td align="center">
        <img src="https://user-images.githubusercontent.com/60212785/76186851-02dc8e00-6217-11ea-9fda-aec9e90f139d.PNG"width="270px">
