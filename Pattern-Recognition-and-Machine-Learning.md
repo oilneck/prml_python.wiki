@@ -38,7 +38,7 @@ git clone https://github.com/oilneck/prml_python.git
    <tr>
 　　　<th>sec.3 </th>
        <td align="center">
-<img width="120px" alt="basis" src="https://user-images.githubusercontent.com/60212785/76361336-26f8b600-6362-11ea-84ce-c66135018a0a.PNG">
+<img width="230px" alt="basis" src="https://user-images.githubusercontent.com/60212785/76362305-252ff200-6364-11ea-8bd6-26acbb327d9a.PNG">
 <\td>
 <td> <img width="300px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
 </td>
