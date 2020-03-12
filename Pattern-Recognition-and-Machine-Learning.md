@@ -83,7 +83,7 @@ git clone https://github.com/oilneck/prml_python.git
       <td align="center"><img src="https://user-images.githubusercontent.com/60212785/74105498-b6fbe200-4ba1-11ea-9b99-879ecac3d67c.png" width="250px">
       </td>
       <td align="center">
-<img src="https://user-images.githubusercontent.com/60212785/76535007-90410c00-64bd-11ea-92f8-bba26b3b5e31.PNG"width="320px">
+<img src="https://user-images.githubusercontent.com/60212785/76535007-90410c00-64bd-11ea-92f8-bba26b3b5e31.PNG" width="350px">
       </td>
    </tr>
    <tr>
