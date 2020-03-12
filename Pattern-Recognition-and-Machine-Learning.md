@@ -42,7 +42,7 @@ git clone https://github.com/oilneck/prml_python.git
 <\td>
 <td align="center" > <img width="300px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
 </td>
-<td align="center"><img width="230px" src="https://user-images.githubusercontent.com/60212785/76360930-493e0400-6361-11ea-870b-7cd6e063307b.PNG">
+<td align="center"><img width="210px" src="https://user-images.githubusercontent.com/60212785/76360930-493e0400-6361-11ea-870b-7cd6e063307b.PNG">
 </td>
    </tr>
 <tr>
