@@ -95,7 +95,7 @@ git clone https://github.com/oilneck/prml_python.git
 </tbody>
 </table>
 
-## Jupyter Notebook files
+## Notebook 
 - <a href="https://github.com/oilneck/prml_python/blob/master/Notebook/section1.ipynb">sec.1 : Introduction</a>
 - <a href="https://github.com/oilneck/prml_python/blob/master/Notebook/section3.ipynb">sec.3 : Linear Models for Regression </a>
 - <a href="https://github.com/oilneck/prml_python/blob/master/Notebook/section4.ipynb">sec.4 : Linear Models for Classification </a>
