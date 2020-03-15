@@ -42,7 +42,7 @@ git clone https://github.com/oilneck/prml_python.git
 <\td>
 <td align="center" > <img width="300px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
 </td>
-<td align="center"><img width="190px" src="https://user-images.githubusercontent.com/60212785/76708473-6d6f5b80-673a-11ea-82f2-d28b94de5730.PNG">
+<td align="center"><img width="150px" src="https://user-images.githubusercontent.com/60212785/76708473-6d6f5b80-673a-11ea-82f2-d28b94de5730.PNG">
 </td>
    </tr>
 <tr>
@@ -54,7 +54,7 @@ git clone https://github.com/oilneck/prml_python.git
 <a href="https://github.com/oilneck/prml_python/blob/master/Sec3/predictive_distribution.py" > predictive distribution</a>
 </td>
 <td align="center">
-<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/evidence_function.py" > evidence function</a>
+<a href="https://github.com/oilneck/prml_python/blob/master/Sec3/kernel.py" > kernel function</a>
 </td>
 </tr>
      <tr>
