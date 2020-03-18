@@ -43,7 +43,7 @@ git clone https://github.com/oilneck/prml_python.git
        <td align="center">
 <img width="160px"  alt="dirichlet" src="https://user-images.githubusercontent.com/60212785/76978799-81a19b80-697a-11ea-8eda-167b0ad23656.PNG"></td>
     <td align="center">
-<img width="250px"  alt="gaussian_bayes" src="https://user-images.githubusercontent.com/60212785/76978847-90884e00-697a-11ea-95d9-1aedb8dfc983.PNG">
+<img width="200px"  alt="gaussian_bayes" src="https://user-images.githubusercontent.com/60212785/76978847-90884e00-697a-11ea-95d9-1aedb8dfc983.PNG">
 </td>
 </tr>
 
