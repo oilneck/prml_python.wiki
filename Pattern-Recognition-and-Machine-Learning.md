@@ -43,10 +43,24 @@ git clone https://github.com/oilneck/prml_python.git
        <td align="center">
 <img width="290px"  alt="dirichlet" src="https://user-images.githubusercontent.com/60212785/76978799-81a19b80-697a-11ea-8eda-167b0ad23656.PNG"></td>
     <td align="center">
-<img width="290px"  alt="gaussian_bayes" src="https://user-images.githubusercontent.com/60212785/76978847-90884e00-697a-11ea-95d9-1aedb8dfc983.PNG"
->
+<img width="290px"  alt="gaussian_bayes" src="https://user-images.githubusercontent.com/60212785/76979276-11dfe080-697b-11ea-8385-10b2a7083726.PNG">
 </td>
 </tr>
+
+
+
+
+<tr>
+      <th></th>
+      <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec2/central_limit.py">central limit theorem</a>
+</td>
+<td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec2/dirichlet_dist.py">dirichlet distribution</a>
+</td>
+<td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec2/gaussian_bayes.py">Bayesian inference</a>
+</td>
+   </tr>
+   
+
 
 　　　<th>sec.3 </th>
        <td align="center">
