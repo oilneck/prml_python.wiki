@@ -46,10 +46,6 @@ git clone https://github.com/oilneck/prml_python.git
 <img width="200px"  alt="gaussian_bayes" src="https://user-images.githubusercontent.com/60212785/76978847-90884e00-697a-11ea-95d9-1aedb8dfc983.PNG">
 </td>
 </tr>
-
-
-
-
 <tr>
       <th></th>
       <td align="center"><a href="https://github.com/oilneck/prml_python/blob/master/Sec2/central_limit.py">central limit theorem</a>
@@ -66,9 +62,9 @@ git clone https://github.com/oilneck/prml_python.git
        <td align="center">
 <img width="290px"  alt="basis" src="https://user-images.githubusercontent.com/60212785/76362305-252ff200-6364-11ea-8bd6-26acbb327d9a.PNG">
 <\td>
-<td align="center" > <img width="250px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
+<td align="center" > <img width="290px" alt="predictive" src="https://user-images.githubusercontent.com/60212785/76360679-cf0d7f80-6360-11ea-9bed-8ad30975bc70.PNG">
 </td>
-<td align="center"><img width="250px" src="https://user-images.githubusercontent.com/60212785/76708617-917f6c80-673b-11ea-88ba-cb68e0783390.PNG">
+<td align="center"><img width="290px" src="https://user-images.githubusercontent.com/60212785/76708617-917f6c80-673b-11ea-88ba-cb68e0783390.PNG">
 </td>
    </tr>
 <tr>
